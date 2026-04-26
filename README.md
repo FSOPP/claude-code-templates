@@ -45,18 +45,23 @@
 
 ```bash
 # Install a complete development stack
-npx claude-code-templates@latest --agent development-team/frontend-developer --command testing/generate-tests --mcp development/github-integration --yes
+npx claude-code-templates@latest --agent development-team/frontend-developer --command testing/generate-tests --mcp integration/github-integration --yes
 
 # Browse and install interactively
 npx claude-code-templates@latest
 
 # Install specific components
 npx claude-code-templates@latest --agent development-tools/code-reviewer --yes
-npx claude-code-templates@latest --command performance/optimize-bundle --yes
-npx claude-code-templates@latest --setting performance/mcp-timeouts --yes
+npx claude-code-templates@latest --command performance/optimize-bundle-size --yes
+npx claude-code-templates@latest --setting mcp/mcp-timeouts --yes
 npx claude-code-templates@latest --hook git/pre-commit-validation --yes
 npx claude-code-templates@latest --mcp database/postgresql-integration --yes
+
+# Programming languages 
+npx claude-code-templates@latest --agent programming-languages/python-pro,programming-languages/typescript-pro,programming-languages/javascript-pro,programming-languages/sql-pro,programming-languages/golang-pro,programming-languages/shell-scripting-pro,programming-languages/rust-pro,programming-languages/c-sharp-pro,programming-languages/cpp-pro,programming-languages/c-pro,programming-languages/nextjs-developer,programming-languages/flutter-expert,programming-languages/vue-expert,programming-languages/react-specialist,programming-languages/java-architect,programming-languages/angular-architect,programming-languages/swift-expert,programming-languages/embedded-systems,programming-languages/spring-boot-engineer,programming-languages/kotlin-specialist
+
 ```
+
 
 ## What You Get
 
